@@ -1,10 +1,14 @@
 package com.mourikacultures.mourikaproject.service.customer;
 
+import java.util.List;
+
 import com.mourikacultures.mourikaproject.model.customer.Customer;
-import java.util.*;
+import com.mourikacultures.mourikaproject.payload.CustomerDto;
 
 public interface CustomerService {
-    public Customer saveCustomer(Customer customer);
+    public CustomerDto saveCustomer(Customer customer);
 
-    public List<Customer> getAllCustomers();
+    public List<CustomerDto> getAllCustomers();
+
+    public CustomerDto getSingleCustomer(Long customerId);
 }
